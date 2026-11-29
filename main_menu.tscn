@@ -1,3 +1,21 @@
 [gd_scene format=3 uid="uid://1anfhdo7wpbn"]
 
+[ext_resource type="Texture2D" uid="uid://cyna4bgxxxk1e" path="res://moony haven bg.png" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://by6nf8bseklk4" path="res://Moony Haven Title.png" id="2_7vrkn"]
+
 [node name="Main Menu" type="Node2D" unique_id=928893468]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1694221126]
+modulate = Color(0.54497427, 0.5449743, 0.5449741, 1)
+position = Vector2(638.25, 371.75)
+scale = Vector2(0.998077, 1.0365014)
+texture = ExtResource("1_06t4h")
+
+[node name="Title" type="Sprite2D" parent="." unique_id=1421924686]
+position = Vector2(1034, 171)
+scale = Vector2(2.8208337, 2.825)
+texture = ExtResource("2_7vrkn")
+
+[node name="Play" type="Button" parent="." unique_id=819768794]
+offset_right = 8.0
+offset_bottom = 8.0
